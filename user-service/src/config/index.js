@@ -35,9 +35,9 @@ const config = {
     KAFKA_BROKER: process.env.KAFKA_BROKER,
 }
 
-if (!config.GOOGLE_CLIENT_ID) {
-    throw new Error("GOOGLE_CLIENT_ID is not defined in the environment variables");
-}
+// if (!config.GOOGLE_CLIENT_ID) {
+//     throw new Error("GOOGLE_CLIENT_ID is not defined in the environment variables");
+// }
 
 if (!config.SENDGRID_API_KEY) {
     throw new Error("SENDGRID_API_KEY is not defined in the environment variables");

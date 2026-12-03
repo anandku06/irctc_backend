@@ -7,6 +7,7 @@ const logger = require('./config/logger');
 const { config } = require('./config');
 const reqLogger = require('./middlewares/req.middleware');
 const authRoutes = require('./routes/auth.route');
+const userRoutes = require('./routes/user.route')
 
 
 const app = express();
@@ -22,6 +23,7 @@ app.get('/', (req, res) => {
 });
 
 app.use('/api/v1/auth', authRoutes)
+app.use("api/v1/user", userRoutes)
 
 app.get('/health', (req, res) => {
     res.status(200).send('OK');
