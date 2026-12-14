@@ -37,7 +37,7 @@ app.get('/health', (req, res) => {
 
 app.use('/api', routes);
 
-app.use(notFoundx);
+app.use(notFound);
 app.use(errorHandler);
 
 

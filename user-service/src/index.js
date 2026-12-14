@@ -22,8 +22,8 @@ app.get('/', (req, res) => {
     res.send('User Service is running');
 });
 
-app.use('/api/v1/auth', authRoutes)
-app.use("api/v1/user", userRoutes)
+app.use('/auth', authRoutes)
+app.use("/user", userRoutes)
 
 app.get('/health', (req, res) => {
     res.status(200).send('OK');

@@ -9,7 +9,7 @@ const ACCESS_TOKEN_EXPIRY = config.JWT_ACCESS_EXPIRY;
 const REFRESH_TOKEN_EXPIRY = config.JWT_REFRESH_EXPIRY;
 
 exports.generateAccessToken = (userId) => {
-    const payload = { userId };
+    const payload = { id: userId };
 
     return jwt.sign(payload, JWT_SECRET, { expiresIn: ACCESS_TOKEN_EXPIRY });
 }
