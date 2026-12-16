@@ -6,7 +6,7 @@ const config = {
     NODE_ENV: process.env.NODE_ENV,
 
     REDIS_URL: process.env.REDIS_URL,
-    ALLOWED_ORIGINS: process.env.ALLOWED_ORIGINS.split(','),
+    ALLOWED_ORIGINS: process.env.ALLOWED_ORIGINS,
 
     JWT_ACCESS_TOKEN_SECRET: process.env.JWT_ACCESS_SECRET,
     JWT_REFRESH_TOKEN_SECRET: process.env.JWT_REFRESH_SECRET,
@@ -33,7 +33,7 @@ const config = {
 }
 
 
-const requiredConfig = ['JWT_ACCESS_SECRET', 'JWT_REFRESH_SECRET']
+const requiredConfig = ['JWT_ACCESS_TOKEN_SECRET', 'JWT_REFRESH_TOKEN_SECRET']
 
 requiredConfig.forEach((key) => {
     if (!config[key]) {
