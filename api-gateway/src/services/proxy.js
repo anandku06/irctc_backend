@@ -196,6 +196,6 @@ function getCircuitBreakerStatus() {
 module.exports = {
     createProxy,
     CircuitBreaker,
-    ciruitBreakers,
+    circuitBreakers,
     getCircuitBreakerStatus
 }

@@ -8,6 +8,7 @@ const corsMiddleware = require('./middlewares/cors.middleware');
 const errorHandler = require('./middlewares/error.middleware');
 const notFound = require('./middlewares/notFound.middleware');
 const logger = require('./config/logger');
+const routes = require('./routes');
 
 const app = express();
 
