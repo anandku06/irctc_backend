@@ -50,6 +50,18 @@ class InternalServerError extends AppError {
     }
 }
 
+class ServiceUnavailableError extends AppError {
+    constructor(message, errorCode = 'SERVICE_UNAVAILABLE') {
+        super(message, 503, errorCode);
+    }
+}
+
+class GatewayTimeoutError extends AppError {
+    constructor(message, errorCode = 'GATEWAY_TIMEOUT') {
+        super(message, 504, errorCode);
+    }
+}
+
 
 module.exports = {
     AppError,
@@ -59,5 +71,7 @@ module.exports = {
     NotFoundError,
     ConflictError,
     TooManyRequestsError,
-    InternalServerError
+    InternalServerError,
+    ServiceUnavailableError,
+    GatewayTimeoutError
 }
